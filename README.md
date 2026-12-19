@@ -11,7 +11,7 @@ Senior Red Team Operator.
 
 | | |
 |---|---|
-| CVEs credited | **50+** (full list below) |
+| CVEs credited | **99** (finder on 98, analyst on 1; full list below) |
 | Published GitHub Security Advisories | **27** (10 of them without a published CVE) |
 | Long-form write-ups | **56** at https://r3vpwnx.space/research/ |
 | Organizations | US Department of Health and Human Services (Head Start), NIST, DOE / Argonne National Laboratory (Advanced Photon Source), EleutherAI, rOpenSci, HoloViz, Comet ML |
