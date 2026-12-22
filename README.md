@@ -11,7 +11,7 @@ Senior Red Team Operator.
 
 | | |
 |---|---|
-| CVEs credited | **99** (finder on 98, analyst on 1; full list below) |
+| CVEs credited | **107** (finder on 106, analyst on 1; full list below) |
 | Published GitHub Security Advisories | **27** (10 of them without a published CVE) |
 | Long-form write-ups | **56** at https://r3vpwnx.space/research/ |
 | Organizations | US Department of Health and Human Services (Head Start), NIST, DOE / Argonne National Laboratory (Advanced Photon Source), EleutherAI, rOpenSci, HoloViz, Comet ML |
@@ -21,7 +21,7 @@ argument injection, SQL injection, broken access control and cross-tenant IDOR, 
 traversal, DNS-rebinding authentication bypass, and memory safety.
 
 Counts are verified against the CVE Program's API (published records that credit me) and the GitHub
-Advisory Database; last checked 2026-12-19.
+Advisory Database; last checked 2026-12-22.
 
 ## CVEs
 
@@ -30,6 +30,14 @@ advisory, and "advisory" goes to the CNA's advisory page.
 
 | Published | CVE | Product | Title | CWE | Links |
 |---|---|---|---|---|---|
+| 2026-12-21 | [CVE-2026-156939](https://www.cve.org/CVERecord?id=CVE-2026-156939) | cogent3 | Cogent3 through 2026.12.11 Code Execution via FeatureMap Span Type Deserialization | CWE-502 | [advisory](https://www.vulncheck.com/advisories/cogent3-through-2026.12.11-code-execution-via-featuremap-span-type-deserialization) |
+| 2026-12-21 | [CVE-2026-156938](https://www.cve.org/CVERecord?id=CVE-2026-156938) | FinalCif | FinalCif through 182 Code Execution via eval() in SymmetryElement._float | CWE-95 | [advisory](https://www.vulncheck.com/advisories/finalcif-through-182-code-execution-via-eval-in-symmetryelement-float) |
+| 2026-12-21 | [CVE-2026-156937](https://www.cve.org/CVERecord?id=CVE-2026-156937) | cmaqsatproc | cmaqsatproc before 0.5.3 Code Execution via eval() in open_griddesc | CWE-95 | [advisory](https://www.vulncheck.com/advisories/cmaqsatproc-before-0.5.3-code-execution-via-eval-in-open-griddesc) |
+| 2026-12-21 | [CVE-2026-156936](https://www.cve.org/CVERecord?id=CVE-2026-156936) | liquidpy | liquidpy 0.10.0 before 0.10.4 Sandbox Escape via attr, map and where Filters | CWE-693 | [advisory](https://www.vulncheck.com/advisories/liquidpy-0.10.0-before-0.10.4-sandbox-escape-via-attr-map-and-where-filters) |
+| 2026-12-21 | [CVE-2026-156935](https://www.cve.org/CVERecord?id=CVE-2026-156935) | smodels | SModelS before 3.3.0 Unauthenticated Code Execution via eval() in databaseServer | CWE-95 | [advisory](https://www.vulncheck.com/advisories/smodels-before-3.3.0-unauthenticated-code-execution-via-eval-in-databaseserver) |
+| 2026-12-21 | [CVE-2026-156934](https://www.cve.org/CVERecord?id=CVE-2026-156934) | crystals | Crystals through 1.7.0 Code Execution via CIFParser.sym_ops_from_equiv eval() | CWE-95 | [advisory](https://www.vulncheck.com/advisories/crystals-through-1.7.0-code-execution-via-cifparser-sym-ops-from-equiv-eval) |
+| 2026-12-21 | [CVE-2026-156933](https://www.cve.org/CVERecord?id=CVE-2026-156933) | cif2ice | cif2ice before 0.4.2 Code Execution via eval() in read_and_process | CWE-95 | [advisory](https://www.vulncheck.com/advisories/cif2ice-before-0.4.2-code-execution-via-eval-in-read-and-process) |
+| 2026-12-21 | [CVE-2026-156932](https://www.cve.org/CVERecord?id=CVE-2026-156932) | pywatershed | pywatershed through 3.0.0 Code Execution via yaml.Loader in Control.from_yaml | CWE-502 | [advisory](https://www.vulncheck.com/advisories/pywatershed-through-3.0.0-code-execution-via-yaml-loader-in-control-from-yaml) |
 | 2026-12-18 | [CVE-2026-155917](https://www.cve.org/CVERecord?id=CVE-2026-155917) | ComfyUI-Easy-Use | ComfyUI-Easy-Use 1.3.6 through 1.4.2 Code Injection via Simple Math Node Formula | CWE-95 | [advisory](https://www.vulncheck.com/advisories/comfyui-easy-use-1.3.6-through-1.4.2-code-injection-via-simple-math-node-formula) |
 | 2026-12-18 | [CVE-2026-155914](https://www.cve.org/CVERecord?id=CVE-2026-155914) | GPy | GPy 1.8.1 before 1.16.1 Code Injection via class Field in load_model | CWE-95 | [advisory](https://www.vulncheck.com/advisories/gpy-1.8.1-before-1.16.1-code-injection-via-class-field-in-load-model) |
 | 2026-12-17 | [CVE-2026-155367](https://www.cve.org/CVERecord?id=CVE-2026-155367) | lm-evaluation-harness | EleutherAI lm-evaluation-harness 0.4.7 through 0.4.13 Code Injection via SCORE Math Grader | CWE-95 | [advisory](https://www.vulncheck.com/advisories/eleutherai-lm-evaluation-harness-0.4.7-through-0.4.13-code-injection-via-score-math-grader) |
@@ -150,12 +158,14 @@ advisory, and "advisory" goes to the CNA's advisory page.
 Independent coverage of the research: news, databases that credit me, maintainers' notes. The maintained
 list is at https://r3vpwnx.space/mentions/.
 
+- 2026-12-20: [Dilanka Kaushal Hewage (r3vpwnx) - 95 CVE credits - CVE Census](https://cve.webcracy.ch/researcher/dilanka-kaushal-hewage-r3vpwnx), CVE Census (Webcracy.ch) (CVE-2026-155917, CVE-2026-155914, CVE-2026-155367, CVE-2026-155366, CVE-2026-155365, CVE-2026-155364, CVE-2026-155363, CVE-2026-155362, CVE-2026-154724, CVE-2026-154723)
 - 2026-12-10: [CVE-2026-149833 - gptme shell auto-approval bypass](https://www.thehackerwire.com/vulnerability/CVE-2026-149833/), TheHackerWire (CVE-2026-149833)
 - 2026-12-04: [Security Bulletin: high-risk vulnerability alert for December 2 (in Chinese)](https://cn-sec.com/archives/5636355.html), cn-sec.com (from Tanzhi Security) (CVE-2026-141342)
 - 2026-12-03: [CVE-2026-144453 - AgentCrew MCP $ref SSRF and local file read](https://cve.threatint.com/CVE/CVE-2026-144453), ThreatInt (CVE-2026-144453)
 - 2026-12-03: [HoloViz Lumen lets YAML tags reach the dashboard process](https://dev.to/johnettagaweraks/holoviz-lumen-lets-yaml-tags-reach-the-dashboard-process-h6h), DEV Community (johnettagaweraks) (CVE-2026-141342)
 - 2026-12-02: [Leo 6.9.0 released](https://groups.google.com/g/leo-editor/c/Z-J4E_G26sY), leo-editor mailing list (Edward K. Ream) (CVE-2026-137994)
 - 2026-12-02: [greptimedb-mcp-server's Read-Only Gate Does Not Read Comments the Way the Database Does](https://modelcontextproblems.com/#incident-227), Model Context Problems (CVE-2026-144452)
+- 2026-12-01: [Lumen releases: Version 1.4.1 (security release)](https://lumen.holoviz.org/en/docs/latest/releases/), HoloViz Lumen release notes (CVE-2026-141342)
 - 2026-11-30: [CVE in CHGNet model loading; fix merged to main (in Japanese)](https://debono.co.jp/media/chgnet-from-file-torch-load-cve/), debono BtoB AI Marketing Navi (CVE-2026-138444)
 - 2026-11-27: [CVE-2026-137996: Zettlr before 4.11.0 Unvalidated URI Scheme Handling via Markdown Links](https://securityonline.info/cve-watchtower/cve-2026-137996/), SecurityOnline CVE Watchtower (CVE-2026-137996)
 - 2026-11-22: [OpenShot Video Editor: Malicious project file threatens code execution](https://www.secnews.gr/en/752960/openshot-video-editor-cve-2026-134704/), SecNews.gr (CVE-2026-134704)
