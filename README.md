@@ -11,8 +11,8 @@ Senior Red Team Operator.
 
 | | |
 |---|---|
-| CVEs credited | **107** (finder on 106, analyst on 1; full list below) |
-| Published GitHub Security Advisories | **27** (10 of them without a published CVE) |
+| CVEs credited | **117** (finder on 116, analyst on 1; full list below) |
+| Published GitHub Security Advisories | **31** (12 of them without a published CVE) |
 | Long-form write-ups | **56** at https://r3vpwnx.space/research/ |
 | Organizations | US Department of Health and Human Services (Head Start), NIST, DOE / Argonne National Laboratory (Advanced Photon Source), EleutherAI, rOpenSci, HoloViz, Comet ML |
 
@@ -21,7 +21,7 @@ argument injection, SQL injection, broken access control and cross-tenant IDOR, 
 traversal, DNS-rebinding authentication bypass, and memory safety.
 
 Counts are verified against the CVE Program's API (published records that credit me) and the GitHub
-Advisory Database; last checked 2026-12-22.
+Advisory Database; last checked 2026-12-23.
 
 ## CVEs
 
@@ -30,6 +30,16 @@ advisory, and "advisory" goes to the CNA's advisory page.
 
 | Published | CVE | Product | Title | CWE | Links |
 |---|---|---|---|---|---|
+| 2026-12-22 | [CVE-2026-158298](https://www.cve.org/CVERecord?id=CVE-2026-158298) | ovos-tts-plugin-cotovia | ovos-tts-plugin-cotovia before 0.5.1a1 OS Command Injection via get_tts() | CWE-78 | [advisory](https://www.vulncheck.com/advisories/ovos-tts-plugin-cotovia-before-0.5-1a1-os-command-injection-via-get-tts) |
+| 2026-12-22 | [CVE-2026-158297](https://www.cve.org/CVERecord?id=CVE-2026-158297) | ampworks | ampworks before 0.1.1 Code Injection via eval() in dQdV GUI upload_data Callback | CWE-95 | [advisory](https://www.vulncheck.com/advisories/ampworks-before-0.1.1-code-injection-via-eval-in-dqdv-gui-upload-data-callback) |
+| 2026-12-22 | [CVE-2026-158296](https://www.cve.org/CVERecord?id=CVE-2026-158296) | cardiac-geometries | cardiac-geometries before 1.1.9 Code Injection via eval() in Geometry.from_file() | CWE-95 | [advisory](https://www.vulncheck.com/advisories/cardiac-geometries-before-1.1.9-code-injection-via-eval-in-geometry-from-file) |
+| 2026-12-22 | [CVE-2026-158295](https://www.cve.org/CVERecord?id=CVE-2026-158295) | biobb_common | biobb_common before 5.4.1 OS Command Injection via Zip Member Names in unzip_top() | CWE-78 | [advisory](https://www.vulncheck.com/advisories/biobb-common-before-5.4.1-os-command-injection-via-zip-member-names-in-unzip-top) |
+| 2026-12-22 | [CVE-2026-158294](https://www.cve.org/CVERecord?id=CVE-2026-158294) | py_mesa_reader | py_mesa_reader before 0.4.1 Code Injection via eval() in MesaData | CWE-95 | [GHSA-4cfp](https://github.com/wmwolf/py_mesa_reader/security/advisories/GHSA-4cfp-39gj-gq9w) / [advisory](https://www.vulncheck.com/advisories/py-mesa-reader-before-0.4.1-code-injection-via-eval-in-mesadata) |
+| 2026-12-22 | [CVE-2026-158293](https://www.cve.org/CVERecord?id=CVE-2026-158293) | deflacue | deflacue before 2.1.1 OS Command Injection via Cue Sheet Metadata | CWE-78 | [advisory](https://www.vulncheck.com/advisories/deflacue-before-2.1.1-os-command-injection-via-cue-sheet-metadata) |
+| 2026-12-22 | [CVE-2026-158292](https://www.cve.org/CVERecord?id=CVE-2026-158292) | jaxkineticmodel | jaxkineticmodel before 0.0.5 Code Injection via SBML Event Trigger | CWE-95 | [advisory](https://www.vulncheck.com/advisories/jaxkineticmodel-before-0.0.5-code-injection-via-sbml-event-trigger) |
+| 2026-12-22 | [CVE-2026-158291](https://www.cve.org/CVERecord?id=CVE-2026-158291) | pydantic-avro | pydantic-avro before 0.13.1 Code Injection via avro_to_pydantic Generated Code | CWE-94 | [GHSA-gpjf](https://github.com/godatadriven/pydantic-avro/security/advisories/GHSA-gpjf-jfv4-p3qc) / [advisory](https://www.vulncheck.com/advisories/pydantic-avro-before-0.13.1-code-injection-via-avro-to-pydantic-generated-code) |
+| 2026-12-22 | [CVE-2026-158290](https://www.cve.org/CVERecord?id=CVE-2026-158290) | lounger | SeldomQA lounger before 1.8.1 Insecure Deserialization via Shared Disk Cache Directory | CWE-379 | [advisory](https://www.vulncheck.com/advisories/seldomqa-lounger-before-1.8.1-insecure-deserialization-via-shared-disk-cache-directory) |
+| 2026-12-22 | [CVE-2026-158289](https://www.cve.org/CVERecord?id=CVE-2026-158289) | LUNAR | LUNAR before commit a9ef88c Code Injection via nuttered_eval() in cif2lmp.py | CWE-95 | [advisory](https://www.vulncheck.com/advisories/lunar-before-commit-a9ef88c-code-injection-via-nuttered-eval-in-cif2lmp-py) |
 | 2026-12-21 | [CVE-2026-156939](https://www.cve.org/CVERecord?id=CVE-2026-156939) | cogent3 | Cogent3 through 2026.12.11 Code Execution via FeatureMap Span Type Deserialization | CWE-502 | [advisory](https://www.vulncheck.com/advisories/cogent3-through-2026.12.11-code-execution-via-featuremap-span-type-deserialization) |
 | 2026-12-21 | [CVE-2026-156938](https://www.cve.org/CVERecord?id=CVE-2026-156938) | FinalCif | FinalCif through 182 Code Execution via eval() in SymmetryElement._float | CWE-95 | [advisory](https://www.vulncheck.com/advisories/finalcif-through-182-code-execution-via-eval-in-symmetryelement-float) |
 | 2026-12-21 | [CVE-2026-156937](https://www.cve.org/CVERecord?id=CVE-2026-156937) | cmaqsatproc | cmaqsatproc before 0.5.3 Code Execution via eval() in open_griddesc | CWE-95 | [advisory](https://www.vulncheck.com/advisories/cmaqsatproc-before-0.5.3-code-execution-via-eval-in-open-griddesc) |
@@ -142,6 +152,8 @@ advisory, and "advisory" goes to the CNA's advisory page.
 
 | Published | Advisory | Repository | Summary | Severity | Write-up |
 |---|---|---|---|---|---|
+| 2026-12-22 | [GHSA-mwm3-mp5m-m3g6](https://github.com/NationalSecurityAgency/skills-service/security/advisories/GHSA-mwm3-mp5m-m3g6) | NationalSecurityAgency/skills-service | Broken access control: admin-group "remove project/quiz/badge" self-grants admin on any project, quiz, or global badge (account/project takeover) | High 8.8 | - |
+| 2026-12-22 | [GHSA-hxch-jq2g-wg68](https://github.com/nexpy/nexpy/security/advisories/GHSA-hxch-jq2g-wg68) | nexpy/nexpy | Unsafe handling of saved fits loaded from NeXus files | High 7.8 | - |
 | 2026-12-17 | [GHSA-xcfp-9rjf-f9mr](https://github.com/HHS/Head-Start-TTADP/security/advisories/GHSA-xcfp-9rjf-f9mr) | HHS/Head-Start-TTADP | Missing authorization in the activity-reports goals endpoint lets any user read goals for arbitrary grants across all regions | Medium 4.3 | [write-up](https://r3vpwnx.space/research/head-start-ttadp-sqli-and-grant-authz/) |
 | 2026-12-17 | [GHSA-gj23-q73w-3hp4](https://github.com/HHS/Head-Start-TTADP/security/advisories/GHSA-gj23-q73w-3hp4) | HHS/Head-Start-TTADP | Low-privilege SQL injection in the citations endpoint (grantIds) giving full database read and write, plus cross-region IDOR | High 8.8 | [write-up](https://r3vpwnx.space/research/head-start-ttadp-sqli-and-grant-authz/) |
 | 2026-12-17 | [GHSA-g4w3-ff5h-3c7q](https://github.com/sqlfluff/sqlfluff/security/advisories/GHSA-g4w3-ff5h-3c7q) | sqlfluff/sqlfluff | Bypass of `--library-path none` safety control can allow arbitrary code execution | High 8.4 | - |
