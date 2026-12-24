@@ -11,8 +11,8 @@ Senior Red Team Operator.
 
 | | |
 |---|---|
-| CVEs credited | **117** (finder on 116, analyst on 1; full list below) |
-| Published GitHub Security Advisories | **31** (12 of them without a published CVE) |
+| CVEs credited | **118** (finder on 117, analyst on 1; full list below) |
+| Published GitHub Security Advisories | **32** (12 of them without a published CVE) |
 | Long-form write-ups | **56** at https://r3vpwnx.space/research/ |
 | Organizations | US Department of Health and Human Services (Head Start), NIST, DOE / Argonne National Laboratory (Advanced Photon Source), EleutherAI, rOpenSci, HoloViz, Comet ML |
 
@@ -21,7 +21,7 @@ argument injection, SQL injection, broken access control and cross-tenant IDOR, 
 traversal, DNS-rebinding authentication bypass, and memory safety.
 
 Counts are verified against the CVE Program's API (published records that credit me) and the GitHub
-Advisory Database; last checked 2026-12-23.
+Advisory Database; last checked 2026-12-24.
 
 ## CVEs
 
@@ -30,6 +30,7 @@ advisory, and "advisory" goes to the CNA's advisory page.
 
 | Published | CVE | Product | Title | CWE | Links |
 |---|---|---|---|---|---|
+| 2026-12-23 | [CVE-2026-158881](https://www.cve.org/CVERecord?id=CVE-2026-158881) | ngboost | ngboost 0.5.10 before 0.7.0 Unsafe Deserialization via load_ngboost_model | CWE-502 | [GHSA-pccf](https://github.com/stanfordmlgroup/ngboost/security/advisories/GHSA-pccf-fh22-g7j2) / [advisory](https://www.vulncheck.com/advisories/ngboost-0.5.10-before-0.7.0-unsafe-deserialization-via-load-ngboost-model) |
 | 2026-12-22 | [CVE-2026-158298](https://www.cve.org/CVERecord?id=CVE-2026-158298) | ovos-tts-plugin-cotovia | ovos-tts-plugin-cotovia before 0.5.1a1 OS Command Injection via get_tts() | CWE-78 | [advisory](https://www.vulncheck.com/advisories/ovos-tts-plugin-cotovia-before-0.5-1a1-os-command-injection-via-get-tts) |
 | 2026-12-22 | [CVE-2026-158297](https://www.cve.org/CVERecord?id=CVE-2026-158297) | ampworks | ampworks before 0.1.1 Code Injection via eval() in dQdV GUI upload_data Callback | CWE-95 | [advisory](https://www.vulncheck.com/advisories/ampworks-before-0.1.1-code-injection-via-eval-in-dqdv-gui-upload-data-callback) |
 | 2026-12-22 | [CVE-2026-158296](https://www.cve.org/CVERecord?id=CVE-2026-158296) | cardiac-geometries | cardiac-geometries before 1.1.9 Code Injection via eval() in Geometry.from_file() | CWE-95 | [advisory](https://www.vulncheck.com/advisories/cardiac-geometries-before-1.1.9-code-injection-via-eval-in-geometry-from-file) |
