@@ -11,8 +11,8 @@ Senior Red Team Operator.
 
 | | |
 |---|---|
-| CVEs credited | **118** (finder on 117, analyst on 1; full list below) |
-| Published GitHub Security Advisories | **33** (13 of them without a published CVE) |
+| CVEs credited | **126** (finder on 125, analyst on 1; full list below) |
+| Published GitHub Security Advisories | **35** (14 of them without a published CVE) |
 | Long-form write-ups | **56** at https://r3vpwnx.space/research/ |
 | Organizations | US Department of Health and Human Services (Head Start), NIST, DOE / Argonne National Laboratory (Advanced Photon Source), EleutherAI, rOpenSci, HoloViz, Comet ML |
 
@@ -30,6 +30,14 @@ advisory, and "advisory" goes to the CNA's advisory page.
 
 | Published | CVE | Product | Title | CWE | Links |
 |---|---|---|---|---|---|
+| 2026-12-26 | [CVE-2026-160238](https://www.cve.org/CVERecord?id=CVE-2026-160238) | fused-render | fused-render before 0.9.62 RCE via DNS Rebinding of Terminal API | CWE-346 | [advisory](https://www.vulncheck.com/advisories/fused-render-before-0.9.62-rce-via-dns-rebinding-of-terminal-api) |
+| 2026-12-26 | [CVE-2026-160226](https://www.cve.org/CVERecord?id=CVE-2026-160226) | pyorc | pyOpenRiverCam through 0.9.10 Code Injection via NetCDF camera_shape Attribute | CWE-95 | [advisory](https://www.vulncheck.com/advisories/pyopenrivercam-through-0.9.10-code-injection-via-netcdf-camera-shape-attribute) |
+| 2026-12-26 | [CVE-2026-160225](https://www.cve.org/CVERecord?id=CVE-2026-160225) | ndlib | NDlib 6.0.0 through 6.0.1 Code Injection via NDQL WHEN and UPDATE Expressions | CWE-95 | [advisory](https://www.vulncheck.com/advisories/ndlib-6.0.0-through-6.0.1-code-injection-via-ndql-when-and-update-expressions) |
+| 2026-12-26 | [CVE-2026-160224](https://www.cve.org/CVERecord?id=CVE-2026-160224) | AeroSandbox | AeroSandbox before 4.3.0 Deserialization RCE via .asb File in load() | CWE-502 | [advisory](https://www.vulncheck.com/advisories/aerosandbox-before-4.3.0-deserialization-rce-via-asb-file-in-load) |
+| 2026-12-26 | [CVE-2026-160223](https://www.cve.org/CVERecord?id=CVE-2026-160223) | yalqen | Yalqen 0.5.21 before 0.5.34 Local File Disclosure via .shtml and XHTML .xml | CWE-346 | [GHSA-3v99](https://github.com/YSamed/yalqen/security/advisories/GHSA-3v99-98hw-6j6c) / [advisory](https://www.vulncheck.com/advisories/yalqen-0.5.21-before-0.5.34-local-file-disclosure-via-shtml-and-xhtml-xml) |
+| 2026-12-26 | [CVE-2026-160222](https://www.cve.org/CVERecord?id=CVE-2026-160222) | kotori | Kotori through 0.29.1 Unauthenticated RCE via HTTP Export API from/to Parameters | CWE-95 | [advisory](https://www.vulncheck.com/advisories/kotori-through-0.29.1-unauthenticated-rce-via-http-export-api-from-to-parameters) |
+| 2026-12-26 | [CVE-2026-160221](https://www.cve.org/CVERecord?id=CVE-2026-160221) | mdfreader | mdfreader through 4.8.1 Code Injection via MDF Channel Conversion Formula | CWE-95 | [advisory](https://www.vulncheck.com/advisories/mdfreader-through-4.8.1-code-injection-via-mdf-channel-conversion-formula) |
+| 2026-12-26 | [CVE-2026-160220](https://www.cve.org/CVERecord?id=CVE-2026-160220) | jaal | Jaal before 0.2.0 Code Injection via Dashboard Node and Edge Filter | CWE-95 | [advisory](https://www.vulncheck.com/advisories/jaal-before-0.2.0-code-injection-via-dashboard-node-and-edge-filter) |
 | 2026-12-23 | [CVE-2026-158881](https://www.cve.org/CVERecord?id=CVE-2026-158881) | ngboost | ngboost 0.5.10 before 0.7.0 Unsafe Deserialization via load_ngboost_model | CWE-502 | [GHSA-pccf](https://github.com/stanfordmlgroup/ngboost/security/advisories/GHSA-pccf-fh22-g7j2) / [advisory](https://www.vulncheck.com/advisories/ngboost-0.5.10-before-0.7.0-unsafe-deserialization-via-load-ngboost-model) |
 | 2026-12-22 | [CVE-2026-158298](https://www.cve.org/CVERecord?id=CVE-2026-158298) | ovos-tts-plugin-cotovia | ovos-tts-plugin-cotovia before 0.5.1a1 OS Command Injection via get_tts() | CWE-78 | [advisory](https://www.vulncheck.com/advisories/ovos-tts-plugin-cotovia-before-0.5-1a1-os-command-injection-via-get-tts) |
 | 2026-12-22 | [CVE-2026-158297](https://www.cve.org/CVERecord?id=CVE-2026-158297) | ampworks | ampworks before 0.1.1 Code Injection via eval() in dQdV GUI upload_data Callback | CWE-95 | [advisory](https://www.vulncheck.com/advisories/ampworks-before-0.1.1-code-injection-via-eval-in-dqdv-gui-upload-data-callback) |
@@ -153,7 +161,8 @@ advisory, and "advisory" goes to the CNA's advisory page.
 
 | Published | Advisory | Repository | Summary | Severity | Write-up |
 |---|---|---|---|---|---|
-| 2026-12-25 | [GHSA-3v99-98hw-6j6c](https://github.com/YSamed/yalqen/security/advisories/GHSA-3v99-98hw-6j6c) | YSamed/yalqen | Yalqen: local .shtml and XHTML .xml documents stay on the shared file: origin and read other local files (bypass of the CVE-2026-156959 fix) (CWE-346) | Medium 5.5 | - |
+| 2026-12-26 | [GHSA-jg82-c63p-pc59](https://github.com/netenglabs/suzieq/security/advisories/GHSA-jg82-c63p-pc59) | netenglabs/suzieq | SuzieQ: code execution on the REST server via the query_str filter parameter (CWE-95) | High 8.8 | - |
+| 2026-12-26 | [GHSA-f77f-824f-hcx3](https://github.com/mischuh/canonic/security/advisories/GHSA-f77f-824f-hcx3) | mischuh/canonic | run_sql on PostgreSQL can write to the database because the read-only transaction is not applied | Medium 5.4 | - |
 | 2026-12-22 | [GHSA-mwm3-mp5m-m3g6](https://github.com/NationalSecurityAgency/skills-service/security/advisories/GHSA-mwm3-mp5m-m3g6) | NationalSecurityAgency/skills-service | Broken access control: admin-group "remove project/quiz/badge" self-grants admin on any project, quiz, or global badge (account/project takeover) | High 8.8 | - |
 | 2026-12-22 | [GHSA-hxch-jq2g-wg68](https://github.com/nexpy/nexpy/security/advisories/GHSA-hxch-jq2g-wg68) | nexpy/nexpy | Unsafe handling of saved fits loaded from NeXus files | High 7.8 | - |
 | 2026-12-17 | [GHSA-xcfp-9rjf-f9mr](https://github.com/HHS/Head-Start-TTADP/security/advisories/GHSA-xcfp-9rjf-f9mr) | HHS/Head-Start-TTADP | Missing authorization in the activity-reports goals endpoint lets any user read goals for arbitrary grants across all regions | Medium 4.3 | [write-up](https://r3vpwnx.space/research/head-start-ttadp-sqli-and-grant-authz/) |
