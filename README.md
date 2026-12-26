@@ -12,7 +12,7 @@ Senior Red Team Operator.
 | | |
 |---|---|
 | CVEs credited | **118** (finder on 117, analyst on 1; full list below) |
-| Published GitHub Security Advisories | **32** (12 of them without a published CVE) |
+| Published GitHub Security Advisories | **33** (13 of them without a published CVE) |
 | Long-form write-ups | **56** at https://r3vpwnx.space/research/ |
 | Organizations | US Department of Health and Human Services (Head Start), NIST, DOE / Argonne National Laboratory (Advanced Photon Source), EleutherAI, rOpenSci, HoloViz, Comet ML |
 
@@ -21,7 +21,7 @@ argument injection, SQL injection, broken access control and cross-tenant IDOR, 
 traversal, DNS-rebinding authentication bypass, and memory safety.
 
 Counts are verified against the CVE Program's API (published records that credit me) and the GitHub
-Advisory Database; last checked 2026-12-24.
+Advisory Database; last checked 2026-12-26.
 
 ## CVEs
 
@@ -153,6 +153,7 @@ advisory, and "advisory" goes to the CNA's advisory page.
 
 | Published | Advisory | Repository | Summary | Severity | Write-up |
 |---|---|---|---|---|---|
+| 2026-12-25 | [GHSA-3v99-98hw-6j6c](https://github.com/YSamed/yalqen/security/advisories/GHSA-3v99-98hw-6j6c) | YSamed/yalqen | Yalqen: local .shtml and XHTML .xml documents stay on the shared file: origin and read other local files (bypass of the CVE-2026-156959 fix) (CWE-346) | Medium 5.5 | - |
 | 2026-12-22 | [GHSA-mwm3-mp5m-m3g6](https://github.com/NationalSecurityAgency/skills-service/security/advisories/GHSA-mwm3-mp5m-m3g6) | NationalSecurityAgency/skills-service | Broken access control: admin-group "remove project/quiz/badge" self-grants admin on any project, quiz, or global badge (account/project takeover) | High 8.8 | - |
 | 2026-12-22 | [GHSA-hxch-jq2g-wg68](https://github.com/nexpy/nexpy/security/advisories/GHSA-hxch-jq2g-wg68) | nexpy/nexpy | Unsafe handling of saved fits loaded from NeXus files | High 7.8 | - |
 | 2026-12-17 | [GHSA-xcfp-9rjf-f9mr](https://github.com/HHS/Head-Start-TTADP/security/advisories/GHSA-xcfp-9rjf-f9mr) | HHS/Head-Start-TTADP | Missing authorization in the activity-reports goals endpoint lets any user read goals for arbitrary grants across all regions | Medium 4.3 | [write-up](https://r3vpwnx.space/research/head-start-ttadp-sqli-and-grant-authz/) |
