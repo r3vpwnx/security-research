@@ -12,7 +12,7 @@ Senior Red Team Operator.
 | | |
 |---|---|
 | CVEs credited | **126** (finder on 125, analyst on 1; full list below) |
-| Published GitHub Security Advisories | **35** (14 of them without a published CVE) |
+| Published GitHub Security Advisories | **36** (15 of them without a published CVE) |
 | Long-form write-ups | **56** at https://r3vpwnx.space/research/ |
 | Organizations | US Department of Health and Human Services (Head Start), NIST, DOE / Argonne National Laboratory (Advanced Photon Source), EleutherAI, rOpenSci, HoloViz, Comet ML |
 
@@ -21,7 +21,7 @@ argument injection, SQL injection, broken access control and cross-tenant IDOR, 
 traversal, DNS-rebinding authentication bypass, and memory safety.
 
 Counts are verified against the CVE Program's API (published records that credit me) and the GitHub
-Advisory Database; last checked 2026-12-26.
+Advisory Database; last checked 2026-12-29.
 
 ## CVEs
 
@@ -161,6 +161,7 @@ advisory, and "advisory" goes to the CNA's advisory page.
 
 | Published | Advisory | Repository | Summary | Severity | Write-up |
 |---|---|---|---|---|---|
+| 2026-12-28 | [GHSA-qvgh-w9q6-x2jc](https://github.com/nasa-jpl/mango-ingest/security/advisories/GHSA-qvgh-w9q6-x2jc) | nasa-jpl/mango-ingest | SQL injection in API allows arbitrary execution of SQL and commands within the API container | Critical | - |
 | 2026-12-26 | [GHSA-jg82-c63p-pc59](https://github.com/netenglabs/suzieq/security/advisories/GHSA-jg82-c63p-pc59) | netenglabs/suzieq | SuzieQ: code execution on the REST server via the query_str filter parameter (CWE-95) | High 8.8 | - |
 | 2026-12-26 | [GHSA-f77f-824f-hcx3](https://github.com/mischuh/canonic/security/advisories/GHSA-f77f-824f-hcx3) | mischuh/canonic | run_sql on PostgreSQL can write to the database because the read-only transaction is not applied | Medium 5.4 | - |
 | 2026-12-22 | [GHSA-mwm3-mp5m-m3g6](https://github.com/NationalSecurityAgency/skills-service/security/advisories/GHSA-mwm3-mp5m-m3g6) | NationalSecurityAgency/skills-service | Broken access control: admin-group "remove project/quiz/badge" self-grants admin on any project, quiz, or global badge (account/project takeover) | High 8.8 | - |
@@ -181,6 +182,7 @@ advisory, and "advisory" goes to the CNA's advisory page.
 Independent coverage of the research: news, databases that credit me, maintainers' notes. The maintained
 list is at https://r3vpwnx.space/mentions/.
 
+- 2026-12-27: [Dilanka Kaushal Hewage: AI security research](https://theinjection.dev/researchers/dilanka-kaushal-hewage/), The Injection (CVE-2026-155917, CVE-2026-149833, CVE-2026-144453, CVE-2026-129855)
 - 2026-12-20: [Dilanka Kaushal Hewage (r3vpwnx) - 95 CVE credits - CVE Census](https://cve.webcracy.ch/researcher/dilanka-kaushal-hewage-r3vpwnx), CVE Census (Webcracy.ch) (CVE-2026-155917, CVE-2026-155914, CVE-2026-155367, CVE-2026-155366, CVE-2026-155365, CVE-2026-155364, CVE-2026-155363, CVE-2026-155362, CVE-2026-154724, CVE-2026-154723)
 - 2026-12-10: [CVE-2026-149833 - gptme shell auto-approval bypass](https://www.thehackerwire.com/vulnerability/CVE-2026-149833/), TheHackerWire (CVE-2026-149833)
 - 2026-12-04: [Security Bulletin: high-risk vulnerability alert for December 2 (in Chinese)](https://cn-sec.com/archives/5636355.html), cn-sec.com (from Tanzhi Security) (CVE-2026-141342)
