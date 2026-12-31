@@ -12,7 +12,7 @@ Senior Red Team Operator.
 | | |
 |---|---|
 | CVEs credited | **126** (finder on 125, analyst on 1; full list below) |
-| Published GitHub Security Advisories | **36** (15 of them without a published CVE) |
+| Published GitHub Security Advisories | **38** (17 of them without a published CVE) |
 | Long-form write-ups | **63** at https://r3vpwnx.space/research/ |
 | Organizations | US Department of Health and Human Services (Head Start), NIST, DOE / Argonne National Laboratory (Advanced Photon Source), EleutherAI, rOpenSci, HoloViz, Comet ML |
 
@@ -161,6 +161,8 @@ advisory, and "advisory" goes to the CNA's advisory page.
 
 | Published | Advisory | Repository | Summary | Severity | Write-up |
 |---|---|---|---|---|---|
+| 2026-12-31 | [GHSA-vggg-5pv7-wfq5](https://github.com/Gr1N/aiodogstatsd/security/advisories/GHSA-vggg-5pv7-wfq5) | Gr1N/aiodogstatsd | Metrics injection through unescaped tags | Medium 5.3 | - |
+| 2026-12-30 | [GHSA-v4wf-8g9h-wfgw](https://github.com/snakemake/snakefmt/security/advisories/GHSA-v4wf-8g9h-wfgw) | snakemake/snakefmt | snakefmt runs code from parameter names when formatting or checking a Snakefile | High 7.8 | - |
 | 2026-12-28 | [GHSA-qvgh-w9q6-x2jc](https://github.com/nasa-jpl/mango-ingest/security/advisories/GHSA-qvgh-w9q6-x2jc) | nasa-jpl/mango-ingest | SQL injection in API allows arbitrary execution of SQL and commands within the API container | Critical | [write-up](https://r3vpwnx.space/research/mango-ingest-version-id-sqli-rce/) |
 | 2026-12-26 | [GHSA-jg82-c63p-pc59](https://github.com/netenglabs/suzieq/security/advisories/GHSA-jg82-c63p-pc59) | netenglabs/suzieq | SuzieQ: code execution on the REST server via the query_str filter parameter (CWE-95) | High 8.8 | - |
 | 2026-12-26 | [GHSA-f77f-824f-hcx3](https://github.com/mischuh/canonic/security/advisories/GHSA-f77f-824f-hcx3) | mischuh/canonic | run_sql on PostgreSQL can write to the database because the read-only transaction is not applied | Medium 5.4 | - |
