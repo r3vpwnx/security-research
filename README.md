@@ -11,7 +11,7 @@ Senior Red Team Operator.
 
 | | |
 |---|---|
-| CVEs credited | **126** (finder on 125, analyst on 1; full list below) |
+| CVEs credited | **150** (finder on 149, analyst on 1; full list below) |
 | Published GitHub Security Advisories | **38** (17 of them without a published CVE) |
 | Long-form write-ups | **63** at https://r3vpwnx.space/research/ |
 | Organizations | US Department of Health and Human Services (Head Start), NIST, DOE / Argonne National Laboratory (Advanced Photon Source), EleutherAI, rOpenSci, HoloViz, Comet ML |
@@ -21,7 +21,7 @@ argument injection, SQL injection, broken access control and cross-tenant IDOR, 
 traversal, DNS-rebinding authentication bypass, and memory safety.
 
 Counts are verified against the CVE Program's API (published records that credit me) and the GitHub
-Advisory Database; last checked 2026-12-31.
+Advisory Database; last checked 2027-01-01.
 
 ## CVEs
 
@@ -30,6 +30,30 @@ advisory, and "advisory" goes to the CNA's advisory page.
 
 | Published | CVE | Product | Title | CWE | Links |
 |---|---|---|---|---|---|
+| 2026-12-31 | [CVE-2026-163515](https://www.cve.org/CVERecord?id=CVE-2026-163515) | synalinks | Synalinks through 0.11.13 Safe Mode Bypass via Program.load() Deserialization | CWE-502 | [advisory](https://www.vulncheck.com/advisories/synalinks-through-0.11.13-safe-mode-bypass-via-program-load-deserialization) |
+| 2026-12-31 | [CVE-2026-163514](https://www.cve.org/CVERecord?id=CVE-2026-163514) | tensorwaves | TensorWaves before 0.5.2 Deserialization RCE via YAMLSummary.load_latest_parameters() | CWE-502 | [advisory](https://www.vulncheck.com/advisories/tensorwaves-before-0.5.2-deserialization-rce-via-yamlsummary-load-latest-parameters) |
+| 2026-12-31 | [CVE-2026-163513](https://www.cve.org/CVERecord?id=CVE-2026-163513) | zillion | Zillion before 0.16.0 Code Injection via row_filters in Report._apply_row_filters() | CWE-95 | [advisory](https://www.vulncheck.com/advisories/zillion-before-0.16.0-code-injection-via-row-filters-in-report-apply-row-filters) |
+| 2026-12-31 | [CVE-2026-163511](https://www.cve.org/CVERecord?id=CVE-2026-163511) | reasoning-core | reasoning-core before 0.5.1 Code Injection via sympify in Answer Scorers | CWE-95 | [advisory](https://www.vulncheck.com/advisories/reasoning-core-before-0.5.1-code-injection-via-sympify-in-answer-scorers) |
+| 2026-12-31 | [CVE-2026-163510](https://www.cve.org/CVERecord?id=CVE-2026-163510) | nap | NAP nappy through rev260402 Code Injection via eval() in read_cube() | CWE-95 | [advisory](https://www.vulncheck.com/advisories/nap-nappy-through-rev260402-code-injection-via-eval-in-read-cube) |
+| 2026-12-31 | [CVE-2026-163509](https://www.cve.org/CVERecord?id=CVE-2026-163509) | das | DAS before 0.33.3 and 1.0.4 Deserialization RCE via _params.yaml | CWE-502 | [advisory](https://www.vulncheck.com/advisories/das-before-0.33.3-and-1.0.4-deserialization-rce-via-params-yaml) |
+| 2026-12-31 | [CVE-2026-163508](https://www.cve.org/CVERecord?id=CVE-2026-163508) | sos-matlab | sos-matlab before 0.20.5 Code Injection via %get Variable Transfer | CWE-94 | [advisory](https://www.vulncheck.com/advisories/sos-matlab-before-0.20.5-code-injection-via-get-variable-transfer) |
+| 2026-12-31 | [CVE-2026-163507](https://www.cve.org/CVERecord?id=CVE-2026-163507) | sos-ruby | sos-ruby before 0.20.2 Code Injection via %get Variable Transfer | CWE-94 | [advisory](https://www.vulncheck.com/advisories/sos-ruby-before-0.20.2-code-injection-via-get-variable-transfer) |
+| 2026-12-31 | [CVE-2026-163506](https://www.cve.org/CVERecord?id=CVE-2026-163506) | sos-scilab | sos-scilab before 0.21.0 Code Injection via %get Variable Transfer | CWE-94 | [advisory](https://www.vulncheck.com/advisories/sos-scilab-before-0.21.0-code-injection-via-get-variable-transfer) |
+| 2026-12-31 | [CVE-2026-163505](https://www.cve.org/CVERecord?id=CVE-2026-163505) | ripgrepy | ripgrepy before 2.3.0 Argument Injection via Search Pattern in Ripgrepy.run() | CWE-88 | [advisory](https://www.vulncheck.com/advisories/ripgrepy-before-2.3.0-argument-injection-via-search-pattern-in-ripgrepy-run) |
+| 2026-12-31 | [CVE-2026-163504](https://www.cve.org/CVERecord?id=CVE-2026-163504) | sos-bash | sos-bash before 0.21.2 OS Command Injection via %get Variable Transfer | CWE-78 | [advisory](https://www.vulncheck.com/advisories/sos-bash-before-0.21.2-os-command-injection-via-get-variable-transfer) |
+| 2026-12-31 | [CVE-2026-163503](https://www.cve.org/CVERecord?id=CVE-2026-163503) | Holix | Holix before 1.1.26 Code Injection via calculate Tool Expression | CWE-95 | [advisory](https://www.vulncheck.com/advisories/holix-before-1.1.26-code-injection-via-calculate-tool-expression) |
+| 2026-12-31 | [CVE-2026-163502](https://www.cve.org/CVERecord?id=CVE-2026-163502) | janome | Janome before 0.6.0 Unsafe Deserialization via Compiled User Dictionary | CWE-502 | [advisory](https://www.vulncheck.com/advisories/janome-before-0.6.0-unsafe-deserialization-via-compiled-user-dictionary) |
+| 2026-12-31 | [CVE-2026-163501](https://www.cve.org/CVERecord?id=CVE-2026-163501) | PyXtal | PyXtal through 1.1.5 Code Injection via Space Group Symbol in read_cif | CWE-95 | [advisory](https://www.vulncheck.com/advisories/pyxtal-through-1.1.5-code-injection-via-space-group-symbol-in-read-cif) |
+| 2026-12-31 | [CVE-2026-163500](https://www.cve.org/CVERecord?id=CVE-2026-163500) | Rankify | Rankify through 0.1.4 Code Execution via Hardcoded trust_remote_code in TransformerRanker | CWE-829 | [advisory](https://www.vulncheck.com/advisories/rankify-through-0.1.4-code-execution-via-hardcoded-trust-remote-code-in-transformerranker) |
+| 2026-12-31 | [CVE-2026-163499](https://www.cve.org/CVERecord?id=CVE-2026-163499) | osl-dynamics | osl-dynamics before 3.10.2 Unsafe Deserialization via NumpyLoader in config.yml | CWE-502 | [advisory](https://www.vulncheck.com/advisories/osl-dynamics-before-3.10.2-unsafe-deserialization-via-numpyloader-in-config-yml) |
+| 2026-12-31 | [CVE-2026-163498](https://www.cve.org/CVERecord?id=CVE-2026-163498) | sos-julia | sos-julia before 0.20.2 Code Injection via %get Variable Transfer | CWE-94 | [advisory](https://www.vulncheck.com/advisories/sos-julia-before-0.20.2-code-injection-via-get-variable-transfer) |
+| 2026-12-31 | [CVE-2026-163497](https://www.cve.org/CVERecord?id=CVE-2026-163497) | getdist | getdist through 1.7.7 Unsafe YAML Deserialization RCE via yaml_load() | CWE-502 | [advisory](https://www.vulncheck.com/advisories/getdist-through-1.7.7-unsafe-yaml-deserialization-rce-via-yaml-load) |
+| 2026-12-31 | [CVE-2026-163496](https://www.cve.org/CVERecord?id=CVE-2026-163496) | pyclibrary | pyclibrary before 0.4.3 Code Injection via CParser.eval() Macro Evaluation | CWE-95 | [advisory](https://www.vulncheck.com/advisories/pyclibrary-before-0.4.3-code-injection-via-cparser-eval-macro-evaluation) |
+| 2026-12-31 | [CVE-2026-163495](https://www.cve.org/CVERecord?id=CVE-2026-163495) | ComfyUI-Login | ComfyUI-Login before 1.0.1 Authentication Bypass via Static File Suffix | CWE-288 | [advisory](https://www.vulncheck.com/advisories/comfyui-login-before-1.0.1-authentication-bypass-via-static-file-suffix) |
+| 2026-12-31 | [CVE-2026-163494](https://www.cve.org/CVERecord?id=CVE-2026-163494) | Minari | Minari through 0.6.0 Code Execution via env_spec entry_point in metadata.json | CWE-470 | [advisory](https://www.vulncheck.com/advisories/minari-through-0.6.0-code-execution-via-env-spec-entry-point-in-metadata-json) |
+| 2026-12-31 | [CVE-2026-163493](https://www.cve.org/CVERecord?id=CVE-2026-163493) | mcp-server-starrocks | mcp-server-starrocks before 0.5.0 Code Injection via plotly_expr in query_and_plotly_chart | CWE-95 | [advisory](https://www.vulncheck.com/advisories/mcp-server-starrocks-before-0.5.0-code-injection-via-plotly-expr-in-query-and-plotly-chart) |
+| 2026-12-31 | [CVE-2026-163492](https://www.cve.org/CVERecord?id=CVE-2026-163492) | pyvcell | pyvcell through 0.5.2 Code Injection via vcField Expressions in VCML Models | CWE-95 | [advisory](https://www.vulncheck.com/advisories/pyvcell-through-0.5.2-code-injection-via-vcfield-expressions-in-vcml-models) |
+| 2026-12-31 | [CVE-2026-163491](https://www.cve.org/CVERecord?id=CVE-2026-163491) | DHParser | DHParser before 1.9.13 Code Injection via eval() in read_local_config | CWE-95 | [advisory](https://www.vulncheck.com/advisories/dhparser-before-1.9.13-code-injection-via-eval-in-read-local-config) |
 | 2026-12-26 | [CVE-2026-160238](https://www.cve.org/CVERecord?id=CVE-2026-160238) | fused-render | fused-render before 0.9.62 RCE via DNS Rebinding of Terminal API | CWE-346 | [advisory](https://www.vulncheck.com/advisories/fused-render-before-0.9.62-rce-via-dns-rebinding-of-terminal-api) |
 | 2026-12-26 | [CVE-2026-160226](https://www.cve.org/CVERecord?id=CVE-2026-160226) | pyorc | pyOpenRiverCam through 0.9.10 Code Injection via NetCDF camera_shape Attribute | CWE-95 | [advisory](https://www.vulncheck.com/advisories/pyopenrivercam-through-0.9.10-code-injection-via-netcdf-camera-shape-attribute) |
 | 2026-12-26 | [CVE-2026-160225](https://www.cve.org/CVERecord?id=CVE-2026-160225) | ndlib | NDlib 6.0.0 through 6.0.1 Code Injection via NDQL WHEN and UPDATE Expressions | CWE-95 | [advisory](https://www.vulncheck.com/advisories/ndlib-6.0.0-through-6.0.1-code-injection-via-ndql-when-and-update-expressions) |
