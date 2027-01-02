@@ -12,7 +12,7 @@ Senior Red Team Operator.
 | | |
 |---|---|
 | CVEs credited | **150** (finder on 149, analyst on 1; full list below) |
-| Published GitHub Security Advisories | **38** (17 of them without a published CVE) |
+| Published GitHub Security Advisories | **39** (18 of them without a published CVE) |
 | Long-form write-ups | **63** at https://r3vpwnx.space/research/ |
 | Organizations | US Department of Health and Human Services (Head Start), NIST, DOE / Argonne National Laboratory (Advanced Photon Source), EleutherAI, rOpenSci, HoloViz, Comet ML |
 
@@ -21,7 +21,7 @@ argument injection, SQL injection, broken access control and cross-tenant IDOR, 
 traversal, DNS-rebinding authentication bypass, and memory safety.
 
 Counts are verified against the CVE Program's API (published records that credit me) and the GitHub
-Advisory Database; last checked 2027-01-01.
+Advisory Database; last checked 2027-01-02.
 
 ## CVEs
 
@@ -185,6 +185,7 @@ advisory, and "advisory" goes to the CNA's advisory page.
 
 | Published | Advisory | Repository | Summary | Severity | Write-up |
 |---|---|---|---|---|---|
+| 2027-01-02 | [GHSA-9cff-3339-98mg](https://github.com/foxglove/mcap/security/advisories/GHSA-9cff-3339-98mg) | foxglove/mcap | mcap-ros1-support: code execution from a ROS 1 schema name | High 7.8 | - |
 | 2026-12-31 | [GHSA-vggg-5pv7-wfq5](https://github.com/Gr1N/aiodogstatsd/security/advisories/GHSA-vggg-5pv7-wfq5) | Gr1N/aiodogstatsd | Metrics injection through unescaped tags | Medium 5.3 | - |
 | 2026-12-30 | [GHSA-v4wf-8g9h-wfgw](https://github.com/snakemake/snakefmt/security/advisories/GHSA-v4wf-8g9h-wfgw) | snakemake/snakefmt | snakefmt runs code from parameter names when formatting or checking a Snakefile | High 7.8 | - |
 | 2026-12-28 | [GHSA-qvgh-w9q6-x2jc](https://github.com/nasa-jpl/mango-ingest/security/advisories/GHSA-qvgh-w9q6-x2jc) | nasa-jpl/mango-ingest | SQL injection in API allows arbitrary execution of SQL and commands within the API container | Critical | [write-up](https://r3vpwnx.space/research/mango-ingest-version-id-sqli-rce/) |
